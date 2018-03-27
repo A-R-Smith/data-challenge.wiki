@@ -48,5 +48,5 @@ the company to help innovate better solutions to their data problems.
 done in this role. Had to learn some system administration and infrastructure architecture
 skills to achieve goals.
 
-
+[[https://github.com/A-R-Smith/data-challenge/blob/master/pres/img/IMG_0081.JPG|alt=hub]]
 
