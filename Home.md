@@ -28,7 +28,7 @@ weeks for quarter.
 
 Also, in this technical lead role I was able to work on a few pilots to bring department data into the new Hadoop environment at Nationwide. This started my journey away from traditional software development and into the data space.
 
-## Data Architect/
+## Data Architect/Scientist/Engineer
 Due to my work on the legacy data strategy and the Hadoop pilot, I was recruited to join the newly formed Enterprise Data Office on the "Innovation Team". Technically, our job titles were "Architect" but we were really doing a combination of that, software development, data analysis/science and infrastructure/data engineering. Our titles changed several times over the last year or so while we figured out exactly what we were doing. I started as an Architect, then moved to Data Scientist and then moved to Data Engineer since they just created that role at Nationwide. 
 
 Our goals were to deliver innovative proof of concepts of cutting edge data-centric technology as well as more tradition data science work. Here my work includes:
