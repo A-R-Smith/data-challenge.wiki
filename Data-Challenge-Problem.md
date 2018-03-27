@@ -1,6 +1,6 @@
 ## Contents
 1. My simple Solution
-Performance Considerations
-Possible Improvements
-Unit Tests
+1. Performance Considerations
+1. Possible Improvements
+1. Unit Tests
 1. Distributed Solution
