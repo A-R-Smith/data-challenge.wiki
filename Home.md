@@ -6,7 +6,7 @@ Received by Bachelors in Computer Science & Engineering with a minor in Physics 
 During my time as OSU I was a research assistant in a computer vision lab. While there I worked on some small computer vision scripts written in MATLAB.
 
 ## Work experience. 
-Shortly before graduation I decided not to enter academia as I had planned and decided to enter industry as a developer. I was hired by Nationwide. I was first hired on as a mainframe(COBOL) developer
+Shortly before graduation I decided not to enter academia as I had planned and decided to enter industry as a developer. I was hired by Nationwide. I was first hired on as a mainframe(COBOL) developer.
 
 ### Mainframe Developer
 Some work I did in this role:
