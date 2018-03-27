@@ -50,3 +50,24 @@ skills to achieve goals.
 
 [[https://github.com/A-R-Smith/data-challenge/blob/master/pres/img/IMG_0081.JPG|alt=hub]]
 [[https://github.com/A-R-Smith/data-challenge/blob/master/pres/img/devices.png|alt=devices]]
+
+# Technical Skills
+## Languages
+Strong in Java, Python and Scala (and COBOL)
+Passable in JavaScript, HTML/CSS, BASH and C
+Can hack C++, Powershell, MATLAB, R and SAS
+
+## Tools
+I am proficient is using most build tools and frameworks. I've mainly used Maven, Gradle, SBT, PIP.
+
+I prefer IDEA products for IDEs (Intellij, PyCharm). Jupyter for rapid prototyping.
+
+## Programming and Design
+I have a strong Object Oriented Programming background and am a _true believer_.
+Recently, I've been moving towards Functional Programming for data applications.
+
+## Big Data
+Over the past year and a half I've done a lot of work with Spark, Hadoop, Hive, Kafka and other open source "Big Data", data pipelining and distributed frameworks. Being in a large enterprise, I've had to work around or in conjunction with many packaged data applications such as Informatica, SAS, etc.
+
+
+
