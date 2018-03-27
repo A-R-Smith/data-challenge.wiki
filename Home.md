@@ -49,4 +49,4 @@ done in this role. Had to learn some system administration and infrastructure ar
 skills to achieve goals.
 
 [[https://github.com/A-R-Smith/data-challenge/blob/master/pres/img/IMG_0081.JPG|alt=hub]]
-
+[[https://github.com/A-R-Smith/data-challenge/blob/master/pres/img/devices.png|alt=devices]]
