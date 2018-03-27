@@ -4,3 +4,6 @@
    1. Possible Improvements
    1. Unit Tests
 1. Distributed Solution
+
+## Simple Solution
+Usually when tackling a large data problem (or any programming problem really) I write the easiest naïve solution first.
