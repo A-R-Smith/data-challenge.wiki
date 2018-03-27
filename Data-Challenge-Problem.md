@@ -6,4 +6,4 @@
 1. Distributed Solution
 
 ## Simple Solution
-Usually when tackling a large data problem (or any programming problem really) I write the easiest naïve solution first.
+Usually when tackling a large data problem (or any programming problem really) I write the easiest naïve solution first. The algorithm is to have a sliding window of various
