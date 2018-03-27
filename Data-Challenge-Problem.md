@@ -6,4 +6,16 @@
 1. Distributed Solution
 
 ## Simple Solution
-Usually when tackling a large data problem (or any programming problem really) I write the easiest naïve solution first. The algorithm is to have a sliding window of various
+Usually when tackling a large data problem (or any programming problem really) I write the easiest naïve solution first. The algorithm is to have a sliding window of varying length that iterates through all strings in the files looking for matches. The count of matches for this string are then added to a map with the string itself as the string.
+
+The performance for this solution is bad. From the sheer combinatorics of how many possible strings can be contained in a file, the map of strings/counts is orders of magnitude larger than the file itself. In order to just to get past memory errors I made this assumption:
+* Strings no longer than 40 characters
+
+Possible improvements:
+* Culling strings that are not close to being in top 10000. 
+* Make more assumptions about data (i.e eliminate whitespace and control characters, try to tokenize the data into smaller strings)
+* Writing the map to disc to save memory
+
+
+
+
