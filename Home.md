@@ -24,8 +24,9 @@ All of the above work had been in a single department at Nationwide. Since I had
 working with internal business partners, external upstream data providers and an external
 downstream marketing vendor. Project was successful; increased speed to market by several
 weeks for quarter.
+* Created the disaster recovery plan for the departments application suite which included 40+ applications of an extremely varying technology stacks (Mainframe, Java EE, Web, ETL & Reporting) 
 
-Also, in this technical lead role I was able to work on a few pilots to bring department data into the new Hadoop environment at Nationwide. This started my journey away from tradition software development and into the data space.
+Also, in this technical lead role I was able to work on a few pilots to bring department data into the new Hadoop environment at Nationwide. This started my journey away from traditional software development and into the data space.
 
 
 
