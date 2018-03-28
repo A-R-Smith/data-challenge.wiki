@@ -30,6 +30,16 @@ OR.... we can throw more hardware at it.
 ## Distributed Solution
 This problem is a variation of the classic Map-Reduce Word Count problem that every hadoop beginner does. 
 
-Assuming we have not come up with a better algorithm, we will use my simple solution as the example
+We will use my simple solution as the example.
+
+The Mappers will split the files/lines and run the algorithm finding the string counts for each. 
+The Reducers will combine all the maps into a single map with 10000 keys. 
+
+On average my algorithm uses .4 gb memory per file and takes 30 seconds. That means to calculate the answer of all 100k files in 30secs we need 40k gb ram. (This is not taking into account the CPUs needed)
+
+If we ran the map-reduce on m4.4xlarge (16 cpus, 64 gb ram) we would need 625 machines to run the query in 30s. At $0.8 per hour, this would cost $4.17.
+
+
+
 
 
