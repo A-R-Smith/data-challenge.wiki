@@ -12,7 +12,7 @@ The performance for this solution is bad. From the sheer combinatorics of how ma
 * Strings no longer than 40 characters
 * Throw out non-printable characters
 
-This algorithm takes 30 seconds to run per file on my hardware and takes about .5 GB of memory per file.
+This algorithm takes 30 seconds to run per file on my hardware and takes about .4 GB of memory per file.
 
 Possible improvements:
 * Culling strings that are not close to being in top 10000. 
